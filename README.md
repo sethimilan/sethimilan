@@ -77,6 +77,7 @@ I don't aim to know everything at once. I aim to understand something better eve
 
 - **GitHub:** [Milan Sethi](https://github.com/milansethi2050-cloud)
 - **LinkedIn:** [Connect with me]( https://www.linkedin.com/in/milansethi)
+- 
 
 ---
 
