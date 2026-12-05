@@ -1,16 +1,87 @@
-## Hi there 👋
+# 👋 Hi, I'm Milan Sethi
 
-<!--
-**sethimilan/sethimilan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Beyond Numbers. Into Meaning.
 
-Here are some ideas to get you started:
+**B.Com (Hons.) Student | Aspiring Data Analyst**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a commerce student building my understanding of the world of data. My interest lies in connecting analytical thinking with business understanding and discovering how information can support better decisions.
+
+I believe meaningful analysis begins with asking the right questions, not simply collecting more numbers.
+
+---
+
+## ⚡ My Analytical Toolkit
+
+- 📊 **Microsoft Excel**
+  - Data organisation and cleaning
+  - Spreadsheet analysis
+
+- 🗄️ **SQL / MySQL**
+  - Database management
+  - Data querying and retrieval
+
+- 🐍 **Python**
+  - Programming fundamentals
+  - Data exploration
+
+- 📈 **Power BI**
+  - Data visualisation
+  - Interactive dashboards
+
+---
+
+## 🧭 The Direction I'm Building Towards
+
+- Developing a structured approach to analysing data.
+- Understanding the relationship between business and numbers.
+- Becoming more confident with databases and queries.
+- Learning to communicate findings through visualisation.
+- Turning theoretical knowledge into practical experience.
+
+---
+
+## 🔍 Questions That Interest Me
+
+- What does the data actually tell us?
+- Which patterns are hidden behind the numbers?
+- How can information help businesses make better decisions?
+- How can complex information become easier to understand?
+
+---
+
+## 🛠️ My Workbench
+
+This GitHub profile is where I document my learning process, experiment with datasets, and gradually develop a collection of practical Data Analytics projects.
+
+**My current focus:**
+- Strengthening my Excel skills.
+- Learning SQL and MySQL.
+- Practising Python.
+- Exploring Power BI.
+
+---
+
+## 🧠 My Working Philosophy
+
+> **Curiosity creates questions.**
+>
+> **Analysis brings clarity.**
+>
+> **Consistency builds expertise.**
+
+I don't aim to know everything at once. I aim to understand something better every day.
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** [Milan Sethi](https://github.com/milansethi2050-cloud)
+- **LinkedIn:** [Connect with me]( https://www.linkedin.com/in/milansethi)
+
+---
+
+<p align="center">
+  <b>Built with curiosity. Developed through practice.</b>
+  <br>
+  Driven by the pursuit of understanding.
+</p>
