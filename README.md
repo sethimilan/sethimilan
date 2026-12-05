@@ -75,9 +75,8 @@ I don't aim to know everything at once. I aim to understand something better eve
 
 ## 🤝 Let's Connect
 
-- - GitHub: [Milan Sethi](https://github.com/sethimilan)
-- LinkedIn: [Milan Sethi]( https://www.linkedin.com/in/milansethi)
-
+-  **GitHub:** [Milan Sethi](https://github.com/sethimilan)
+- **LinkedIn:** [Milan Sethi](YOUR_LINKEDIN_PROFILE_URL)
 ---
 
 <p align="center">
